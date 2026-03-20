@@ -5,6 +5,7 @@ export function Tracking() {
     return (
         <>
             <title>Tracking</title>
+            <link rel="icon" href="/images/tracking-favicon.png" type="image/svg+xml" />
             <Header/>
             <div className="tracking-page">
                 <div className="order-tracking">

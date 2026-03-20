@@ -4,7 +4,7 @@ export function OrdersPage() {
     return (
         <>
             <title>Orders</title>
-            
+            <link rel="icon" type="image/png" href="/images/orders-favicon.png" />
             <Header/>
     
             <div className="orders-page">

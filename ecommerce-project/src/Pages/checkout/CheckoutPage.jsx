@@ -1,11 +1,11 @@
 import { CheckoutHeader } from './CheckoutHeader';
 import './CheckoutPage.css';
 
-export function ChechoutPage() {
+export function CheckoutPage() {
     return (
         <>
             <title>Checkout</title>
-            
+            <link rel="icon" href="cart-favicon.png" type="image/png" />
             <CheckoutHeader/>
             <div className="checkout-page">
                 <div className="page-title">Review your order</div>
